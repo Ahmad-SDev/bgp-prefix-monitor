@@ -2,10 +2,10 @@
 
 Watches your BGP prefixes through [RIPEstat](https://stat.ripe.net/) and tells you when something is wrong:
 
-- **Not announced**: no RIS peer sees the prefix anymore
-- **Low visibility**: fewer peers than you expect are seeing it
-- **Unexpected origin**: an ASN you didn't list is announcing it (possible hijack)
-- **RPKI invalid**: an origin is announcing it in a way your ROAs don't allow
+- Not announced: no RIS peer sees the prefix anymore
+- Low visibility: fewer peers than you expect are seeing it
+- Unexpected origin: an ASN you didn't list is announcing it (possible hijack)
+- RPKI invalid: an origin is announcing it in a way your ROAs don't allow
 
 You only get a message when an alert starts or clears, not on every check. If RIPEstat is unreachable for a round, active alerts stay as they are instead of flapping.
 
